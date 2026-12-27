@@ -60,16 +60,26 @@ KrishStore-Handicrafts/
 ---
 
 ## How to Run Locally
+
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/](https://github.com/)<your-username>/KrishStore-Handicrafts.git
    ```
+
 2. **Navigate to the project folder:**
    ```bash
    cd KrishStore-Handicrafts
    ```
-3. **Open in your browser:**
-   Double-click `project.html`, or run `start project.html` in PowerShell / Terminal.
+
+3. **Start a local server with Python:**
+   ```bash
+   python -m http.server 8000 --bind 127.0.0.1
+   ```
+
+4. **Open in your browser:**
+   Visit `http://127.0.0.1:8000/project.html`
+
+*(Alternatively, double-click `project.html` or click **Go Live** in VS Code.)*
 
 ---
 
@@ -78,23 +88,3 @@ KrishStore-Handicrafts/
 - Category filtering and live search bar for products
 - Backend integration (FastAPI / Node.js) with real order storage
 - Payment gateway integration (UPI / Razorpay)
-
----
-## How to Run Locally
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/KrishStore-Handicrafts.git
-   ```
-2. **Navigate to the project folder:**
-   ```bash
-   cd KrishStore-Handicrafts
-   ```
-3. **Open in your browser (PowerShell):**
-   ```powershell
-   start project.html
-   ```
-   *(Or run a local server with Python:)*
-   ```bash
-   python -m http.server 8000
-   ```
-   Then visit `http://localhost:8000/project.html`.
